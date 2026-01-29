@@ -25,7 +25,7 @@ const Header = ({ cartCount, cartTotal }) => {
       <div className="container">
         <Link className="navbar-brand" to="/">
           <i className="bi bi-stars me-2"></i>
-          NEO-BHARAT
+          Saman-Hub
           <span className="holographic-text" style={{ fontSize: '0.6em', marginLeft: '10px' }}>
             FUTURE COMMERCE
           </span>

@@ -124,7 +124,7 @@ const App = () => {
           <div className="container">
             <div className="row">
               <div className="col-md-4">
-                <h5 className="footer-brand">NEO-BHARAT</h5>
+                <h5 className="footer-brand">Saman-Hub</h5>
                 <p className="text-white">Future Commerce for Authentic Indian Products</p>
               </div>
               <div className="col-md-4">
@@ -146,7 +146,7 @@ const App = () => {
               </div>
             </div>
             <div className="text-center mt-4 pt-3 border-top border-white">
-              <p className="text-white mb-0">© 2024 NEO-BHARAT. All rights reserved.</p>
+              <p className="text-white mb-0">© 2024 Saman-Hub. All rights reserved.</p>
             </div>
           </div>
         </footer>
